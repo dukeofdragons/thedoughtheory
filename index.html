@@ -64,19 +64,20 @@ main:has(#menu:target,#contact:target)~footer{margin-top:24px}
 <div class="top">Homemade to order. Please order 2–3 days in advance.</div>
 <header><nav><b id="home"><a href="#home" aria-label="The Dough Theory home page" style="background:none;color:inherit;padding:0;font:inherit;text-transform:none;letter-spacing:0">The Dough Theory</a></b><a href="#menu">Menu</a><a href="#cookies">Cookies</a><a href="#cakes">Cakes</a><a href="#order">Order</a><a href="#story">Our story</a><a href="#contact">Contact us</a></nav></header>
 <main>
-<section id="contact"><h1>Contact us</h1><p>Please order 2–3 days in advance.</p><p>Email<br><a href="mailto:orders@thedoughtheory.org">orders@thedoughtheory.org</a></p><p><img class="ic" src="wa-icon.png" alt=""> WhatsApp<br><a href="https://wa.me/971506227708" target="_blank" rel="noopener">050 622 7708</a></p><p><img class="ic" src="ig-icon.png" alt=""> Instagram<br><a href="https://instagram.com/doughtheory.ad" target="_blank" rel="noopener">@doughtheory.ad</a></p><form id="cf"><h2>Send a message</h2>
-<label>Your name<input name="n" required autocomplete="name"></label>
-<label>Phone number<input name="t" type="tel" autocomplete="tel"></label>
-<label>Your message or order<textarea name="m" rows="5" required></textarea></label>
-<button class="btn" value="wa"><img class="ic" src="wa-icon.png" alt=""> Send by WhatsApp</button> <button class="btn" value="mail">Send by email</button>
-<p>This opens your app with the message filled in. Press send there to reach us.</p></form>
+<section id="contact"><h1>Contact us</h1><p>Please order 2–3 days in advance.</p><p>Email<br><a href="mailto:orders@thedoughtheory.org">orders@thedoughtheory.org</a></p><p><img class="ic" src="wa-icon.png" alt=""> WhatsApp<br><a href="https://wa.me/971506227708" target="_blank" rel="noopener">050 622 7708</a></p><p><img class="ic" src="ig-icon.png" alt=""> Instagram<br><a href="https://instagram.com/doughtheory.ad" target="_blank" rel="noopener">@doughtheory.ad</a></p><form id="cf" action="https://formsubmit.co/orders@thedoughtheory.org" method="POST"><h2>Send your order or message</h2>
+<input type="hidden" name="_subject" value="New order or message from the website">
+<input type="hidden" name="_template" value="table">
+<label>Your name<input name="Name" required autocomplete="name"></label>
+<label>Your email<input name="email" type="email" required autocomplete="email"></label>
+<label>Phone number<input name="Phone" type="tel" required autocomplete="tel"></label>
+<label>Date needed (please allow 2–3 days)<input name="Date needed" type="date"></label>
+<label>Your order or message<textarea name="Message" rows="5" required></textarea></label>
+<button class="btn" type="submit">Send order by email</button> <button class="btn" type="button" id="cfwa"><img class="ic" src="wa-icon.png" alt=""> Send by WhatsApp</button></form>
 <script>
-document.getElementById('cf').addEventListener('submit',function(e){
-e.preventDefault();
-var f=e.target,v=f.elements,by=e.submitter&&e.submitter.value;
-var text='Name: '+v.n.value+'\nPhone: '+v.t.value+'\n\n'+v.m.value;
-if(by==='mail')location.href='mailto:orders@thedoughtheory.org?subject='+encodeURIComponent('Website message from '+v.n.value)+'&body='+encodeURIComponent(text);
-else window.open('https://wa.me/971506227708?text='+encodeURIComponent(text),'_blank','noopener');
+document.getElementById('cfwa').addEventListener('click',function(){
+var f=document.getElementById('cf');if(!f.reportValidity())return;
+var v=f.elements,text='Name: '+v.Name.value+'\nPhone: '+v.Phone.value+'\nDate needed: '+v['Date needed'].value+'\n\n'+v.Message.value;
+window.open('https://wa.me/971506227708?text='+encodeURIComponent(text),'_blank','noopener');
 });
 </script>
 </section>
