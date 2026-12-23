@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dough Theory | Cookies and cakes</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="claude:search" content="A one-page bakery website for Dough Theory, telling its family story and showing its cookies and baked cakes and how to order. Maroon and cream menu-style design with the bitten cookie logo, photos and videos.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=EB+Garamond:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#4e0307;--ink:#fbeedc;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:dark}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "EB Garamond",Georgia,serif}
+main,header,footer{max-width:1000px;margin:auto;padding:24px}
+nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center;border-bottom:1px solid;padding-bottom:12px}nav b{margin-right:auto;font-size:1.4rem}
+a{color:inherit}
+h1,h2,h3{font-weight:600;line-height:1.15}
+h1{font-size:clamp(3rem,8vw,5.5rem);margin:0 0 16px}
+h2{font-size:1.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid;padding-bottom:8px;margin:56px 0 24px}
+h3{margin:10px 0 0;text-align:center;font:400 1rem "IBM Plex Mono",monospace;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:center;text-align:center}
+.hero img{width:100%;max-width:420px;margin:auto}
+.hero p,.script{font:1.8rem/1.4 "Dancing Script",cursive}
+.btn{display:inline-block;border:2px solid;border-radius:40px;padding:12px 26px;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+figure{margin:0}.grid img,.grid video{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block}
+.grid.flav img{aspect-ratio:1;border-radius:50%}
+.grid.fest{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.grid.fest img{aspect-ratio:1}
+.grid.steps img{aspect-ratio:5/4}
+.order{border:4px double;padding:28px;margin-top:56px;text-align:center}.order h2{margin-top:0}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;gap:8px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;padding:12px 20px;border-radius:40px}
+footer{padding-bottom:96px;text-align:center}
+#menu{display:none;border:4px double;padding:32px 24px;text-align:center;max-width:640px;margin:auto}#menu:target{display:block}main:has(#menu:target)>:not(#menu){display:none}
+#menu>img{width:200px}#menu h1{text-transform:uppercase;margin:0}#menu .script{margin:0}#menu h2{margin:32px 0 8px;text-align:left}
+#menu ul{list-style:none;padding:0;margin:0}#menu li{display:flex;gap:12px;align-items:center;text-align:left;text-transform:uppercase;padding:5px 0;font:400 1rem "IBM Plex Mono",monospace}#menu li::after{content:"";flex:1;min-width:16px;border-bottom:1px solid}
+:focus-visible{outline:3px solid;outline-offset:4px}
+#menu{border:0;padding:0;max-width:720px}#menu>img{width:100%;display:block}
+</style>
+</head>
+<body>
+<header><nav><b>The Dough Theory</b><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#cookies">Cookies</a><a href="#cakes">Cakes</a><a href="#order">Order</a></nav></header>
+<main>
+<section id="menu"><img src="menu.jpg" alt="The Dough Theory cookie menu. Cookies: Twix, Snickerdoodle, Chocolate Chip, Oreo Red Velvet, Biscoff, Red Velvet Crumbl, Triple Chocolate Chip, Brookie. Order as many as you like. Packs: Individual cookie, Triple Treat Pack (3), Gathering Pack (5), Party Dozen (12). Please order 2 to 3 days in advance."></section>
+
+<section class="hero"><div><h1>Homemade, by family.</h1><p>Where every bite has a story, and every cookie has a theory.</p><a class="btn" href="#order">How to order</a></div><img src="logo.jpg" alt="The Dough Theory, Homemade: logo with a bitten cookie"></section>
+
+<h2 id="story">Our story</h2>
+<p>The idea for The Dough Theory came from Maleeha, and her sisters Mehak and Manha got behind it. They later discussed it with their cousins. Thanweer came up with the name, and Tameeza joined the team to lend her support. It is a family initiative where everyone puts their effort into the baking.</p>
+<p>We started talking about the idea among our friends and family, and the demand began. Soon they were ordering from us for birthdays and personal gatherings. Now we’re planning the next step: taking The Dough Theory commercial.</p>
+
+<h2 id="cookies">Cookies</h2>
+<div class="grid flav"><figure><img src="snickerdoodle.jpg" alt="Snickerdoodle cookie" loading="lazy"><h3>Snickerdoodle</h3></figure>
+<figure><img src="twix.jpg" alt="Twix cookie" loading="lazy"><h3>Twix</h3></figure>
+<figure><img src="biscoff.jpg" alt="Biscoff cookie" loading="lazy"><h3>Biscoff</h3></figure>
+<figure><img src="chips.jpg" alt="Chocolate chip cookie" loading="lazy"><h3>Chocolate chip</h3></figure>
+<figure><img src="redvelvet.jpg" alt="Red velvet cookie" loading="lazy"><h3>Red velvet</h3></figure>
+<figure><img src="oreo.jpg" alt="Red velvet Oreo cookie" loading="lazy"><h3>Red velvet Oreo</h3></figure>
+</div>
+<h2>Festive iced cookies</h2>
+<div class="grid fest"><figure><img src="santa.jpg" alt="Santa iced cookie" loading="lazy"><h3>Santa</h3></figure>
+<figure><img src="reindeer.jpg" alt="Reindeer iced cookie" loading="lazy"><h3>Reindeer</h3></figure>
+<figure><img src="snowman.jpg" alt="Snowman iced cookie" loading="lazy"><h3>Snowman</h3></figure>
+<figure><img src="mitten.jpg" alt="Festive mitten iced cookie" loading="lazy"><h3>Festive mitten</h3></figure>
+<figure><img src="candycane.jpg" alt="Candy cane iced cookie" loading="lazy"><h3>Candy cane</h3></figure>
+<figure><img src="tree.jpg" alt="Snow globe iced cookie" loading="lazy"><h3>Snow globe</h3></figure>
+<figure><img src="stocking.jpg" alt="Stocking iced cookie" loading="lazy"><h3>Stocking</h3></figure>
+<figure><img src="bells.jpg" alt="Jingle bells iced cookie" loading="lazy"><h3>Jingle bells</h3></figure>
+</div>
+<h2>From our kitchen</h2>
+<div class="grid"><figure><img src="brookie.jpg" alt="Brookie cookie" loading="lazy"><h3>Brookie cookie</h3></figure>
+<figure><img src="triple.jpg" alt="Triple chocolate" loading="lazy"><h3>Triple chocolate</h3></figure>
+<figure><img src="assorted.jpg" alt="Assorted cookies" loading="lazy"><h3>Assorted cookies</h3></figure>
+<figure><img src="tray.jpg" alt="Fresh from the oven" loading="lazy"><h3>Fresh from the oven</h3></figure>
+<figure><img src="box.jpg" alt="Boxed to go" loading="lazy"><h3>Boxed to go</h3></figure>
+<figure><video src="festive.mp4" poster="festive-poster.jpg" controls muted playsinline preload="none" aria-label="Festive iced cookies"></video><h3>Festive iced cookies</h3></figure>
+<figure><video src="box-video.mp4" poster="box-video-poster.jpg" controls muted playsinline preload="none" aria-label="Mixed selection"></video><h3>Mixed selection</h3></figure>
+</div>
+<h2 id="cakes">Cakes</h2>
+<p>Baked cakes made to order. Message us with the occasion, size and flavour you have in mind.</p>
+
+<h2>From dough to plate</h2>
+<div class="grid steps"><figure><img src="mix.jpg" alt="Mixing" loading="lazy"><h3>Mixing</h3></figure>
+<figure><img src="oven.jpg" alt="Baking" loading="lazy"><h3>Baking</h3></figure>
+<figure><img src="plate.jpg" alt="Ready to share" loading="lazy"><h3>Ready to share</h3></figure>
+</div>
+<section class="order" id="order">
+<h2>Order</h2>
+<p><strong>Please order 2–3 days in advance.</strong></p>
+<p>Send us what you’d like, how many, the date you need it and any allergies. We’ll reply with the price and pickup or delivery details.</p>
+<p><a class="btn" href="https://wa.me/971506227708?text=Hi%20Dough%20Theory%2C%20I%E2%80%99d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a></p>
+<p><strong>WhatsApp:</strong> 050 622 7708<br><strong>Instagram:</strong> <a href="https://instagram.com/doughtheory.ad" target="_blank" rel="noopener">@doughtheory.ad</a></p>
+</section>
+</main>
+<footer>© 2026 Dough Theory. Follow us on Instagram <a href="https://instagram.com/doughtheory.ad" target="_blank" rel="noopener">@doughtheory.ad</a></footer>
+<a class="wa" href="https://wa.me/971506227708?text=Hi%20Dough%20Theory%2C%20I%E2%80%99d%20like%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Order by WhatsApp"><span aria-hidden="true">💬</span>Order by WhatsApp</a>
+</body>
+</html>
